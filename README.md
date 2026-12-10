@@ -1,4 +1,4 @@
-# Penguin Mass ETL Pipeline Purpose 
+# Penguin Mass ETL Pipeline 
 
 This pipeline reads a fixed sample from the Palmer Penguins dataset and produces
 penguin counts and average body masses by species and island. It skips missing
