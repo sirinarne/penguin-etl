@@ -3,7 +3,7 @@
 This pipeline reads a fixed sample from the Palmer Penguins dataset and produces
 penguin counts and average body masses by species and island. It skips missing
 or invalid masses, converts grams to kilograms, and reports averages to three
-decimal places.
+decimal places. The dataset is available under CC0.
 
 ## Data source
 
